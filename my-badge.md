@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"my","message":"badge"}
+{"schemaVersion":1,"label":"my","message":"88.18%"}
